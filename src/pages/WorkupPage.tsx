@@ -137,12 +137,12 @@ interface TabData { rows: TabRow[]; references: string[] }
 const tabData: Record<TabId, TabData> = {
   cardiac: {
     rows: [
-      { modality: 'Clinical symptoms', findings: 'e.g., progressive exertional dyspnea, peripheral edema, pleural effusion, or other signs of heart failure' },
       { modality: 'Biopsy', findings: 'e.g., eosinophilic infiltration, eosinophilic inflammation, fibrotic changes, necrosis' },
       { modality: 'Magnetic resonance imaging (MRI)', findings: 'e.g., late gadolinium enhancement, thrombus, pericardial effusion, reduced ejection fraction, signs of myocardial edema' },
       { modality: 'Echocardiography', findings: 'e.g., valvular heart disease, reduced ejection fraction, pericardial effusion' },
       { modality: 'Electrocardiography (ECG)', findings: 'e.g., arrhythmia, low voltage, ST-segment abnormalities' },
       { modality: 'Laboratory parameters', findings: 'e.g., elevated troponin I or T (TnI/TnT) and (glomerular filtration rate-corrected) N-terminal prohormone B-type natriuretic peptide (NT-proBNP)' },
+      { modality: 'Clinical examination', findings: 'e.g., progressive exertional dyspnea, peripheral edema, pleural effusion, or other signs of heart failure' },
     ],
     references: [
       'Bishop, G. G., Bergin, J. D., & Kramer, C. M. (2001). Hypereosinophilic syndrome and restrictive cardiomyopathy due to apical thrombi. Circulation, 104(2), E3-4.',
@@ -162,7 +162,7 @@ const tabData: Record<TabId, TabData> = {
     rows: [
       { modality: 'Biopsy/Bronchoalveolar lavage (BAL)', findings: 'e.g., eosinophilic infiltration, eosinophilic inflammation, high number of eosinophils in BAL' },
       { modality: 'Computed tomography (CT)', findings: 'e.g., parenchymal opacities, airway abnormalities, pleural effusion, nodules, emphysema' },
-      { modality: 'X-ray', findings: 'e.g., parenchymal opacities, airway abnormalities, pleural effusion, nodules, emphysema' },
+      { modality: 'Chest radiography', findings: 'e.g., parenchymal opacities, airway abnormalities, pleural effusion, nodules, emphysema' },
       { modality: 'Pulmonary function test (PFT)', findings: 'e.g., reduced forced expiratory volume in 1 second (FEV1), increased fractional exhaled nitric oxide (FeNO), reduced tiffeneau-index, increased airway resistance (Rtot)' },
     ],
     references: [
