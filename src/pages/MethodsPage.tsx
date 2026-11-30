@@ -1,4 +1,4 @@
-import { Info, Activity, BookOpen, AlertTriangle, BarChart3, BadgeCheck } from 'lucide-react';
+import { Info, Activity, AlertTriangle, BarChart3, BadgeCheck } from 'lucide-react';
 import { cn } from '../utils/cn';
 import type { MetaFunction } from 'react-router';
 
@@ -17,14 +17,8 @@ export default function MethodsPage() {
       {/* About section */}
       <Section icon={Info} title="About the Eosinophilia Differentiation Score (EDS)">
         <p className="text-sm text-text-secondary leading-relaxed mb-3.5">
-          The Eosinophilia Differentiation Score (EDS) displays the probability of clonal vs. non-clonal eosinophilia derived from the published discovery cohort.
+          The Eosinophilia Differentiation Score (EDS) displays the probability of clonal vs. non-clonal eosinophilia.
         </p>
-        <InfoBox>
-          For a full description of the cohorts and statistical approach, please refer to the original publication:{' '}
-          <a href="#" className="text-blue font-semibold no-underline hover:underline">
-            Link to publication ↗
-          </a>
-        </InfoBox>
       </Section>
 
       {/* Statistical Background */}
@@ -170,15 +164,6 @@ function Section({
         <h2 className="font-heading text-lg font-semibold text-navy">{title}</h2>
       </div>
       {children}
-    </div>
-  );
-}
-
-function InfoBox({ children }: { children: React.ReactNode }) {
-  return (
-    <div className="flex items-start gap-3.5 bg-blue-pale border border-[#c5d4f0] rounded-lg p-4 mt-5">
-      <BookOpen size={18} className="text-blue shrink-0 mt-0.5" />
-      <p className="text-[13px] text-navy">{children}</p>
     </div>
   );
 }

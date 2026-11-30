@@ -233,7 +233,7 @@ export default function ScorePage() {
               <div className="flex-1 min-w-0">
                 <div className="font-heading text-xl font-bold text-navy mb-3">Eosinophilia Differentiation Score</div>
                 <p className="text-sm text-text-secondary mb-[18px] leading-relaxed">
-                  The Eosinophilia Differentiation Score (EDS) displays the probability of clonal vs. non-clonal eosinophilia derived from the published discovery cohort.
+                  The Eosinophilia Differentiation Score (EDS) displays the probability of clonal vs. non-clonal eosinophilia.
                 </p>
                 <Link
                   to="/methods"

@@ -6,7 +6,6 @@ const navItems = [
   { path: '/', label: 'Score' },
   { path: '/methods', label: 'Methods' },
   { path: '/workup', label: 'Diagnostic workup' },
-  { path: '/contact', label: 'Contact' },
 ];
 
 interface HeaderProps {
