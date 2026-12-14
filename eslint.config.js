@@ -30,4 +30,9 @@ export default defineConfig([
       }],
     },
   },
+  {
+    // Entry of the single-file build: nothing imports it, so no fast refresh.
+    files: ['src/singlefile.tsx'],
+    rules: { 'react-refresh/only-export-components': 'off' },
+  },
 ])
