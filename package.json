@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "react-router dev",
     "build": "tsc -b && react-router build",
+    "build:singlefile": "tsc -b && vite build -c vite.singlefile.config.ts",
     "lint": "eslint .",
     "preview": "sirv build/client --single __spa-fallback.html"
   },
@@ -32,15 +33,16 @@
     "@types/node": "^26.2.0",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.4",
+    "@typescript/native": "npm:typescript@~7.0.2",
     "babel-plugin-react-compiler": "^1.0.0",
     "eslint": "^10.8.1",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.4",
     "globals": "^17.11.0",
     "sirv-cli": "^3.0.1",
-    "@typescript/native": "npm:typescript@~7.0.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-eslint": "^8.67.0",
-    "vite": "^8.2.1"
+    "vite": "^8.2.1",
+    "vite-plugin-singlefile": "^2.3.4"
   }
 }

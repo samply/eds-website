@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Links, Meta, Outlet, Scripts, ScrollRestoration, isRouteErrorResponse, useRouteError } from 'react-router';
+import { Link, Links, Meta, Outlet, Scripts, ScrollRestoration, isRouteErrorResponse, useRouteError } from 'react-router';
 import type { LinksFunction, MetaFunction } from 'react-router';
 import { DEFAULT_FORM_VALUES } from './types';
 import type { FormValues, ScoreContext } from './types';
@@ -73,7 +73,7 @@ export function ErrorBoundary() {
   return (
     <main className="max-w-[1100px] mx-auto px-4 py-16 text-center">
       <h1 className="font-heading text-2xl font-bold text-navy mb-3">{message}</h1>
-      <a href="/" className="text-blue font-semibold">Back to the score</a>
+      <Link to="/" className="text-blue font-semibold">Back to the score</Link>
     </main>
   );
 }
